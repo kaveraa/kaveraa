@@ -257,10 +257,10 @@
     }
   },
   "github": {
-    "commits": 9118,
-    "contributions": 9337,
-    "commitsTotal": 10140,
-    "contributionsTotal": 10360,
+    "commits": 9125,
+    "contributions": 9344,
+    "commitsTotal": 10147,
+    "contributionsTotal": 10367,
     "days": [
       [
         "2025-11-23",
@@ -1740,23 +1740,27 @@
       ],
       [
         "2026-11-27",
-        1
+        8
+      ],
+      [
+        "2026-11-28",
+        0
       ]
     ],
     "languages": [
       {
         "name": "PHP",
-        "share": 0.54045,
+        "share": 0.5405500000000001,
         "repos": 18
       },
       {
         "name": "Vue",
-        "share": 0.5041454545454545,
+        "share": 0.5041545454545454,
         "repos": 11
       },
       {
         "name": "TypeScript",
-        "share": 0.34591,
+        "share": 0.34587,
         "repos": 20
       },
       {
@@ -1766,7 +1770,7 @@
       },
       {
         "name": "JavaScript",
-        "share": 0.27768750000000003,
+        "share": 0.27767916666666664,
         "repos": 24
       },
       {
@@ -1791,12 +1795,12 @@
       },
       {
         "name": "CSS",
-        "share": 0.036466666666666675,
+        "share": 0.03641333333333334,
         "repos": 15
       },
       {
         "name": "Blade",
-        "share": 0.019854545454545455,
+        "share": 0.019845454545454548,
         "repos": 11
       },
       {
@@ -1809,5 +1813,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-11-27T14:58:46.642Z"
+  "builtAt": "2026-11-28T14:08:07.695Z"
 }

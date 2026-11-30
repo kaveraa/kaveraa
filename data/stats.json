@@ -21,9 +21,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T11:05:53+00:00",
       "releases": 7,
-      "downloads": 9,
+      "downloads": 10,
       "period": "total",
-      "monthly": 0,
+      "monthly": 1,
       "stars": 0,
       "url": "https://packagist.org/packages/kaveraa/api-gouv-publique-fr",
       "registry": "packagist",
@@ -162,9 +162,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 51,
+      "downloads": 56,
       "period": "month",
-      "monthly": 51,
+      "monthly": 56,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
@@ -191,9 +191,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:27:18.844Z",
       "releases": 4,
-      "downloads": 37,
+      "downloads": 41,
       "period": "month",
-      "monthly": 37,
+      "monthly": 41,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/prepare-image",
       "registry": "npm",
@@ -219,9 +219,9 @@
       "version": "0.1.0",
       "releasedAt": "2026-10-08T12:51:17.385Z",
       "releases": 1,
-      "downloads": 41,
+      "downloads": 44,
       "period": "month",
-      "monthly": 41,
+      "monthly": 44,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/site-audit",
       "registry": "npm",
@@ -246,9 +246,9 @@
       "version": "0.1.2",
       "releasedAt": "2026-10-08T10:38:05.078Z",
       "releases": 2,
-      "downloads": 26,
+      "downloads": 29,
       "period": "month",
-      "monthly": 26,
+      "monthly": 29,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
       "registry": "npm",
@@ -257,10 +257,10 @@
     }
   },
   "github": {
-    "commits": 9125,
-    "contributions": 9344,
-    "commitsTotal": 10147,
-    "contributionsTotal": 10367,
+    "commits": 9126,
+    "contributions": 9345,
+    "commitsTotal": 10151,
+    "contributionsTotal": 10371,
     "days": [
       [
         "2025-11-30",
@@ -1721,22 +1721,26 @@
       [
         "2026-11-29",
         0
+      ],
+      [
+        "2026-11-30",
+        4
       ]
     ],
     "languages": [
       {
         "name": "PHP",
-        "share": 0.5405500000000001,
+        "share": 0.5406111111111112,
         "repos": 18
       },
       {
         "name": "Vue",
-        "share": 0.5041545454545454,
+        "share": 0.5046363636363635,
         "repos": 11
       },
       {
         "name": "TypeScript",
-        "share": 0.34587,
+        "share": 0.345685,
         "repos": 20
       },
       {
@@ -1746,7 +1750,7 @@
       },
       {
         "name": "JavaScript",
-        "share": 0.27767916666666664,
+        "share": 0.2776541666666666,
         "repos": 24
       },
       {
@@ -1771,12 +1775,12 @@
       },
       {
         "name": "CSS",
-        "share": 0.03641333333333334,
+        "share": 0.036160000000000005,
         "repos": 15
       },
       {
         "name": "Blade",
-        "share": 0.019845454545454548,
+        "share": 0.01999090909090909,
         "repos": 11
       },
       {
@@ -1789,5 +1793,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-11-29T14:11:01.851Z"
+  "builtAt": "2026-11-30T16:50:46.928Z"
 }

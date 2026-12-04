@@ -162,9 +162,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 50,
+      "downloads": 49,
       "period": "month",
-      "monthly": 50,
+      "monthly": 49,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
@@ -257,10 +257,10 @@
     }
   },
   "github": {
-    "commits": 9128,
-    "contributions": 9347,
-    "commitsTotal": 10153,
-    "contributionsTotal": 10373,
+    "commits": 9148,
+    "contributions": 9371,
+    "commitsTotal": 10173,
+    "contributionsTotal": 10397,
     "days": [
       [
         "2025-11-30",
@@ -1736,23 +1736,27 @@
       ],
       [
         "2026-12-03",
+        24
+      ],
+      [
+        "2026-12-04",
         0
       ]
     ],
     "languages": [
       {
         "name": "PHP",
-        "share": 0.5392722222222223,
+        "share": 0.5395,
         "repos": 18
       },
       {
         "name": "Vue",
-        "share": 0.5077727272727273,
+        "share": 0.5075,
         "repos": 11
       },
       {
         "name": "TypeScript",
-        "share": 0.34548500000000004,
+        "share": 0.34558000000000005,
         "repos": 20
       },
       {
@@ -1762,7 +1766,7 @@
       },
       {
         "name": "JavaScript",
-        "share": 0.2776166666666667,
+        "share": 0.2776,
         "repos": 24
       },
       {
@@ -1777,7 +1781,7 @@
       },
       {
         "name": "Python",
-        "share": 0.13176666666666667,
+        "share": 0.13183333333333333,
         "repos": 3
       },
       {
@@ -1787,12 +1791,12 @@
       },
       {
         "name": "CSS",
-        "share": 0.03586,
+        "share": 0.03570666666666667,
         "repos": 15
       },
       {
         "name": "Blade",
-        "share": 0.01991818181818182,
+        "share": 0.01988181818181818,
         "repos": 11
       },
       {
@@ -1805,5 +1809,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-12-03T04:54:11.820Z"
+  "builtAt": "2026-12-04T05:53:20.892Z"
 }

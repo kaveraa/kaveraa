@@ -219,9 +219,9 @@
       "version": "0.1.0",
       "releasedAt": "2026-10-08T12:51:17.385Z",
       "releases": 1,
-      "downloads": 40,
+      "downloads": 39,
       "period": "month",
-      "monthly": 40,
+      "monthly": 39,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/site-audit",
       "registry": "npm",
@@ -257,10 +257,10 @@
     }
   },
   "github": {
-    "commits": 9148,
-    "contributions": 9371,
-    "commitsTotal": 10173,
-    "contributionsTotal": 10397,
+    "commits": 9218,
+    "contributions": 9441,
+    "commitsTotal": 10243,
+    "contributionsTotal": 10467,
     "days": [
       [
         "2025-11-30",
@@ -1740,23 +1740,27 @@
       ],
       [
         "2026-12-04",
-        0
+        39
+      ],
+      [
+        "2026-12-05",
+        31
       ]
     ],
     "languages": [
       {
         "name": "PHP",
-        "share": 0.5395,
+        "share": 0.5397111111111111,
         "repos": 18
       },
       {
         "name": "Vue",
-        "share": 0.5075,
+        "share": 0.507290909090909,
         "repos": 11
       },
       {
         "name": "TypeScript",
-        "share": 0.34558000000000005,
+        "share": 0.345535,
         "repos": 20
       },
       {
@@ -1766,7 +1770,7 @@
       },
       {
         "name": "JavaScript",
-        "share": 0.2776,
+        "share": 0.2779916666666666,
         "repos": 24
       },
       {
@@ -1776,12 +1780,12 @@
       },
       {
         "name": "HTML",
-        "share": 0.21533750000000002,
+        "share": 0.2141375,
         "repos": 8
       },
       {
         "name": "Python",
-        "share": 0.13183333333333333,
+        "share": 0.1314,
         "repos": 3
       },
       {
@@ -1791,12 +1795,12 @@
       },
       {
         "name": "CSS",
-        "share": 0.03570666666666667,
+        "share": 0.03579333333333334,
         "repos": 15
       },
       {
         "name": "Blade",
-        "share": 0.01988181818181818,
+        "share": 0.019854545454545455,
         "repos": 11
       },
       {
@@ -1809,5 +1813,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-12-04T05:53:20.892Z"
+  "builtAt": "2026-12-05T14:16:44.372Z"
 }

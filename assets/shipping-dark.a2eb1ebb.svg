@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img" aria-label="Latest releases: site-audit 0.1.0, api-gouv-publique-fr 1.1.0, laravel-keycloak-sanctum 1.0.4, slug-history 1.0.4, unaccent-search 2.0.4">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img" aria-label="Latest releases: laravel-keycloak-sanctum 1.2.0, unaccent-search 2.1.0, data-lifecycle 1.1.0, slug-history 1.1.0, prepare-image 1.2.0">
   <title>Shipping log</title>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
@@ -27,38 +27,38 @@
     
     <g class="out" style="animation-delay:0.90s">
       <circle cx="40" cy="71" r="4.5" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/>
-      <text class="mono" x="60" y="76" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v0.1.0</text>
-      <text class="mono" x="136" y="76" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">site-audit</text>
-      <text x="860" y="76" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-10-08</text>
-      <text x="352" y="76" font-size="12.5" fill="#b5aaa6">Audit a website you own from the command line</text>
+      <text class="mono" x="60" y="76" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v1.2.0</text>
+      <text class="mono" x="136" y="76" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">laravel-keycloak-sanctum</text>
+      <text x="860" y="76" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-12-05</text>
+      <text x="352" y="76" font-size="12.5" fill="#b5aaa6">Keycloak SSO for a SPA backed by a Laravel API</text>
     </g>
     <g class="out" style="animation-delay:1.06s">
       <circle cx="40" cy="101" r="4.5" fill="#0a0a0b" stroke="#857a76" stroke-width="1.5"/>
-      <text class="mono" x="60" y="106" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v1.1.0</text>
-      <text class="mono" x="136" y="106" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">api-gouv-publique-fr</text>
-      <text x="860" y="106" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-10-08</text>
-      <text x="352" y="106" font-size="12.5" fill="#b5aaa6">Typed client for French public APIs</text>
+      <text class="mono" x="60" y="106" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v2.1.0</text>
+      <text class="mono" x="136" y="106" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">unaccent-search</text>
+      <text x="860" y="106" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-12-05</text>
+      <text x="352" y="106" font-size="12.5" fill="#b5aaa6">Accent and case insensitive SQL search, without a d…</text>
     </g>
     <g class="out" style="animation-delay:1.22s">
       <circle cx="40" cy="131" r="4.5" fill="#0a0a0b" stroke="#857a76" stroke-width="1.5"/>
-      <text class="mono" x="60" y="136" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v1.0.4</text>
-      <text class="mono" x="136" y="136" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">laravel-keycloak-sanctum</text>
-      <text x="860" y="136" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-10-08</text>
-      <text x="352" y="136" font-size="12.5" fill="#b5aaa6">Keycloak SSO for a SPA backed by a Laravel API</text>
+      <text class="mono" x="60" y="136" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v1.1.0</text>
+      <text class="mono" x="136" y="136" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">data-lifecycle</text>
+      <text x="860" y="136" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-12-05</text>
+      <text x="352" y="136" font-size="12.5" fill="#b5aaa6">Keep personal data only as long as needed</text>
     </g>
     <g class="out" style="animation-delay:1.38s">
       <circle cx="40" cy="161" r="4.5" fill="#0a0a0b" stroke="#857a76" stroke-width="1.5"/>
-      <text class="mono" x="60" y="166" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v1.0.4</text>
+      <text class="mono" x="60" y="166" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v1.1.0</text>
       <text class="mono" x="136" y="166" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">slug-history</text>
-      <text x="860" y="166" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-10-08</text>
+      <text x="860" y="166" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-12-05</text>
       <text x="352" y="166" font-size="12.5" fill="#b5aaa6">Keep old URLs working when a slug changes</text>
     </g>
     <g class="out" style="animation-delay:1.54s">
       <circle cx="40" cy="191" r="4.5" fill="#0a0a0b" stroke="#857a76" stroke-width="1.5"/>
-      <text class="mono" x="60" y="196" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v2.0.4</text>
-      <text class="mono" x="136" y="196" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">unaccent-search</text>
-      <text x="860" y="196" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-10-08</text>
-      <text x="352" y="196" font-size="12.5" fill="#b5aaa6">Accent and case insensitive SQL search, without a d…</text>
+      <text class="mono" x="60" y="196" text-anchor="start" font-size="13" font-weight="700" fill="#c0392b">v1.2.0</text>
+      <text class="mono" x="136" y="196" text-anchor="start" font-size="13" font-weight="600" fill="#faf6f3">prepare-image</text>
+      <text x="860" y="196" text-anchor="end" font-size="12" class="mono" fill="#857a76">2026-12-05</text>
+      <text x="352" y="196" font-size="12.5" fill="#b5aaa6">Prepare a user-picked photo for upload</text>
     </g>
   </g>
 </svg>

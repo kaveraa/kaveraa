@@ -47,12 +47,12 @@
       ],
       "repo": "https://github.com/kaveraa/data-lifecycle",
       "language": "PHP",
-      "version": "1.0.4",
-      "releasedAt": "2026-10-08T10:47:57+00:00",
-      "releases": 5,
-      "downloads": 7,
+      "version": "1.1.0",
+      "releasedAt": "2026-12-05T21:09:51+00:00",
+      "releases": 6,
+      "downloads": 8,
       "period": "total",
-      "monthly": 0,
+      "monthly": 1,
       "stars": 0,
       "url": "https://packagist.org/packages/kaveraa/data-lifecycle",
       "registry": "packagist",
@@ -75,12 +75,12 @@
       ],
       "repo": "https://github.com/kaveraa/laravel-keycloak-sanctum",
       "language": "PHP",
-      "version": "1.0.4",
-      "releasedAt": "2026-10-08T10:49:05+00:00",
-      "releases": 5,
-      "downloads": 4,
+      "version": "1.2.0",
+      "releasedAt": "2026-12-05T21:35:16+00:00",
+      "releases": 7,
+      "downloads": 6,
       "period": "total",
-      "monthly": 0,
+      "monthly": 2,
       "stars": 0,
       "url": "https://packagist.org/packages/kaveraa/laravel-keycloak-sanctum",
       "registry": "packagist",
@@ -104,12 +104,12 @@
       ],
       "repo": "https://github.com/kaveraa/slug-history",
       "language": "PHP",
-      "version": "1.0.4",
-      "releasedAt": "2026-10-08T10:48:53+00:00",
-      "releases": 5,
-      "downloads": 9,
+      "version": "1.1.0",
+      "releasedAt": "2026-12-05T20:16:03+00:00",
+      "releases": 6,
+      "downloads": 10,
       "period": "total",
-      "monthly": 0,
+      "monthly": 1,
       "stars": 0,
       "url": "https://packagist.org/packages/kaveraa/slug-history",
       "registry": "packagist",
@@ -132,12 +132,12 @@
       ],
       "repo": "https://github.com/kaveraa/unaccent-search",
       "language": "PHP",
-      "version": "2.0.4",
-      "releasedAt": "2026-10-08T10:48:40+00:00",
-      "releases": 8,
-      "downloads": 8,
+      "version": "2.1.0",
+      "releasedAt": "2026-12-05T21:10:09+00:00",
+      "releases": 9,
+      "downloads": 9,
       "period": "total",
-      "monthly": 0,
+      "monthly": 1,
       "stars": 0,
       "url": "https://packagist.org/packages/kaveraa/unaccent-search",
       "registry": "packagist",
@@ -162,9 +162,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 49,
+      "downloads": 61,
       "period": "month",
-      "monthly": 49,
+      "monthly": 61,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
@@ -188,12 +188,12 @@
       ],
       "repo": "git+https://github.com/kaveraa/prepare-image.git",
       "language": "TypeScript",
-      "version": "1.1.0",
-      "releasedAt": "2026-10-08T10:27:18.844Z",
-      "releases": 4,
-      "downloads": 41,
+      "version": "1.2.0",
+      "releasedAt": "2026-12-05T20:15:57.334Z",
+      "releases": 5,
+      "downloads": 235,
       "period": "month",
-      "monthly": 41,
+      "monthly": 235,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/prepare-image",
       "registry": "npm",
@@ -219,9 +219,9 @@
       "version": "0.1.0",
       "releasedAt": "2026-10-08T12:51:17.385Z",
       "releases": 1,
-      "downloads": 39,
+      "downloads": 43,
       "period": "month",
-      "monthly": 39,
+      "monthly": 43,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/site-audit",
       "registry": "npm",
@@ -246,9 +246,9 @@
       "version": "0.1.2",
       "releasedAt": "2026-10-08T10:38:05.078Z",
       "releases": 2,
-      "downloads": 27,
+      "downloads": 32,
       "period": "month",
-      "monthly": 27,
+      "monthly": 32,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
       "registry": "npm",
@@ -257,39 +257,11 @@
     }
   },
   "github": {
-    "commits": 9218,
-    "contributions": 9441,
-    "commitsTotal": 10243,
-    "contributionsTotal": 10467,
+    "commits": 9422,
+    "contributions": 9664,
+    "commitsTotal": 10447,
+    "contributionsTotal": 10690,
     "days": [
-      [
-        "2025-11-30",
-        0
-      ],
-      [
-        "2025-12-01",
-        6
-      ],
-      [
-        "2025-12-02",
-        1
-      ],
-      [
-        "2025-12-03",
-        10
-      ],
-      [
-        "2025-12-04",
-        3
-      ],
-      [
-        "2025-12-05",
-        6
-      ],
-      [
-        "2025-12-06",
-        0
-      ],
       [
         "2025-12-07",
         0
@@ -1736,7 +1708,7 @@
       ],
       [
         "2026-12-03",
-        24
+        37
       ],
       [
         "2026-12-04",
@@ -1744,7 +1716,11 @@
       ],
       [
         "2026-12-05",
-        31
+        203
+      ],
+      [
+        "2026-12-06",
+        38
       ]
     ],
     "languages": [
@@ -1760,7 +1736,7 @@
       },
       {
         "name": "TypeScript",
-        "share": 0.345535,
+        "share": 0.34648999999999996,
         "repos": 20
       },
       {
@@ -1770,27 +1746,27 @@
       },
       {
         "name": "JavaScript",
-        "share": 0.2779916666666666,
+        "share": 0.2782416666666666,
         "repos": 24
       },
       {
         "name": "C#",
-        "share": 0.26115,
+        "share": 0.2538,
         "repos": 2
       },
       {
         "name": "HTML",
-        "share": 0.2141375,
+        "share": 0.2133,
         "repos": 8
       },
       {
         "name": "Python",
-        "share": 0.1314,
+        "share": 0.1302,
         "repos": 3
       },
       {
         "name": "Shell",
-        "share": 0.12791111111111111,
+        "share": 0.12788888888888889,
         "repos": 9
       },
       {
@@ -1813,5 +1789,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-12-05T14:16:44.372Z"
+  "builtAt": "2026-12-06T14:20:44.398Z"
 }

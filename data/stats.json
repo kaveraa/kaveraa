@@ -144,33 +144,6 @@
       "id": "kaveraa/unaccent-search",
       "name": "unaccent-search"
     },
-    "keycloak-sanctum-vue": {
-      "description": "Vue 3 client for Keycloak login (SSO) with a Laravel API: Sanctum token, user, roles, router guard, authenticated fetch and inactivity logout.",
-      "keywords": [
-        "vue",
-        "vue3",
-        "keycloak",
-        "sanctum",
-        "laravel",
-        "sso",
-        "oidc",
-        "authentication",
-        "vue-router"
-      ],
-      "repo": "git+https://github.com/kaveraa/keycloak-sanctum-vue.git",
-      "language": "TypeScript",
-      "version": "1.1.0",
-      "releasedAt": "2026-10-08T10:29:31.566Z",
-      "releases": 5,
-      "downloads": 68,
-      "period": "month",
-      "monthly": 68,
-      "stars": null,
-      "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
-      "registry": "npm",
-      "id": "@kaveraa/keycloak-sanctum-vue",
-      "name": "keycloak-sanctum-vue"
-    },
     "prepare-image": {
       "description": "Turn the photo someone just picked into an image you can upload: HEIC converted, orientation applied, resized, and location metadata removed.",
       "keywords": [
@@ -199,6 +172,33 @@
       "registry": "npm",
       "id": "@kaveraa/prepare-image",
       "name": "prepare-image"
+    },
+    "keycloak-sanctum-vue": {
+      "description": "Vue 3 client for Keycloak login (SSO) with a Laravel API: Sanctum token, user, roles, router guard, authenticated fetch and inactivity logout.",
+      "keywords": [
+        "vue",
+        "vue3",
+        "keycloak",
+        "sanctum",
+        "laravel",
+        "sso",
+        "oidc",
+        "authentication",
+        "vue-router"
+      ],
+      "repo": "git+https://github.com/kaveraa/keycloak-sanctum-vue.git",
+      "language": "TypeScript",
+      "version": "1.1.0",
+      "releasedAt": "2026-10-08T10:29:31.566Z",
+      "releases": 5,
+      "downloads": 68,
+      "period": "month",
+      "monthly": 68,
+      "stars": null,
+      "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
+      "registry": "npm",
+      "id": "@kaveraa/keycloak-sanctum-vue",
+      "name": "keycloak-sanctum-vue"
     },
     "site-audit": {
       "description": "Audit a website you own from the command line: SEO, security headers, TLS and known vulnerabilities, with a fix for every finding.",
@@ -246,9 +246,9 @@
       "version": "0.1.2",
       "releasedAt": "2026-10-08T10:38:05.078Z",
       "releases": 2,
-      "downloads": 36,
+      "downloads": 35,
       "period": "month",
-      "monthly": 36,
+      "monthly": 35,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
       "registry": "npm",
@@ -257,10 +257,10 @@
     }
   },
   "github": {
-    "commits": 9614,
-    "contributions": 9857,
-    "commitsTotal": 10665,
-    "contributionsTotal": 10909,
+    "commits": 9661,
+    "contributions": 9904,
+    "commitsTotal": 10712,
+    "contributionsTotal": 10956,
     "days": [
       [
         "2025-12-07",
@@ -1741,6 +1741,10 @@
       [
         "2026-12-11",
         71
+      ],
+      [
+        "2026-12-12",
+        47
       ]
     ],
     "languages": [
@@ -1756,7 +1760,7 @@
       },
       {
         "name": "TypeScript",
-        "share": 0.34484499999999996,
+        "share": 0.34483499999999995,
         "repos": 20
       },
       {
@@ -1766,7 +1770,7 @@
       },
       {
         "name": "JavaScript",
-        "share": 0.28154999999999997,
+        "share": 0.2815541666666666,
         "repos": 24
       },
       {
@@ -1786,7 +1790,7 @@
       },
       {
         "name": "Python",
-        "share": 0.11203333333333333,
+        "share": 0.11206666666666666,
         "repos": 3
       },
       {
@@ -1809,5 +1813,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-12-11T21:54:32.566Z"
+  "builtAt": "2026-12-12T20:40:48.561Z"
 }

@@ -164,9 +164,9 @@
       "version": "1.2.0",
       "releasedAt": "2026-12-05T20:15:57.334Z",
       "releases": 5,
-      "downloads": 296,
+      "downloads": 324,
       "period": "month",
-      "monthly": 296,
+      "monthly": 324,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/prepare-image",
       "registry": "npm",
@@ -191,9 +191,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 72,
+      "downloads": 98,
       "period": "month",
-      "monthly": 72,
+      "monthly": 98,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
@@ -219,9 +219,9 @@
       "version": "0.1.0",
       "releasedAt": "2026-10-08T12:51:17.385Z",
       "releases": 1,
-      "downloads": 42,
+      "downloads": 49,
       "period": "month",
-      "monthly": 42,
+      "monthly": 49,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/site-audit",
       "registry": "npm",
@@ -246,9 +246,9 @@
       "version": "0.1.2",
       "releasedAt": "2026-10-08T10:38:05.078Z",
       "releases": 2,
-      "downloads": 40,
+      "downloads": 48,
       "period": "month",
-      "monthly": 40,
+      "monthly": 48,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
       "registry": "npm",
@@ -257,10 +257,10 @@
     }
   },
   "github": {
-    "commits": 9754,
-    "contributions": 9997,
-    "commitsTotal": 10820,
-    "contributionsTotal": 11064,
+    "commits": 9798,
+    "contributions": 10041,
+    "commitsTotal": 10864,
+    "contributionsTotal": 11108,
     "days": [
       [
         "2025-12-14",
@@ -1725,32 +1725,40 @@
       [
         "2026-12-14",
         15
+      ],
+      [
+        "2026-12-15",
+        44
+      ],
+      [
+        "2026-12-16",
+        0
       ]
     ],
     "languages": [
       {
         "name": "PHP",
-        "share": 0.5423888888888889,
+        "share": 0.5425944444444445,
         "repos": 18
       },
       {
         "name": "Vue",
-        "share": 0.5044454545454545,
+        "share": 0.5045545454545455,
         "repos": 11
       },
       {
         "name": "TypeScript",
-        "share": 0.343425,
+        "share": 0.34339000000000003,
         "repos": 20
       },
       {
         "name": "Twig",
-        "share": 0.28969999999999996,
+        "share": 0.28885,
         "repos": 2
       },
       {
         "name": "JavaScript",
-        "share": 0.28480416666666664,
+        "share": 0.2847416666666666,
         "repos": 24
       },
       {
@@ -1775,12 +1783,12 @@
       },
       {
         "name": "CSS",
-        "share": 0.03514666666666666,
+        "share": 0.03508,
         "repos": 15
       },
       {
         "name": "Blade",
-        "share": 0.020054545454545457,
+        "share": 0.020036363636363637,
         "repos": 11
       },
       {
@@ -1793,5 +1801,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-12-14T22:26:23.222Z"
+  "builtAt": "2026-12-16T01:05:26.825Z"
 }

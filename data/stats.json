@@ -164,9 +164,9 @@
       "version": "1.2.0",
       "releasedAt": "2026-12-05T20:15:57.334Z",
       "releases": 5,
-      "downloads": 324,
+      "downloads": 318,
       "period": "month",
-      "monthly": 324,
+      "monthly": 318,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/prepare-image",
       "registry": "npm",
@@ -191,9 +191,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 98,
+      "downloads": 93,
       "period": "month",
-      "monthly": 98,
+      "monthly": 93,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
@@ -246,9 +246,9 @@
       "version": "0.1.2",
       "releasedAt": "2026-10-08T10:38:05.078Z",
       "releases": 2,
-      "downloads": 48,
+      "downloads": 45,
       "period": "month",
-      "monthly": 48,
+      "monthly": 45,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
       "registry": "npm",
@@ -257,10 +257,10 @@
     }
   },
   "github": {
-    "commits": 9798,
-    "contributions": 10041,
-    "commitsTotal": 10864,
-    "contributionsTotal": 11108,
+    "commits": 9823,
+    "contributions": 10066,
+    "commitsTotal": 10889,
+    "contributionsTotal": 11133,
     "days": [
       [
         "2025-12-14",
@@ -1732,13 +1732,13 @@
       ],
       [
         "2026-12-16",
-        0
+        25
       ]
     ],
     "languages": [
       {
         "name": "PHP",
-        "share": 0.5425944444444445,
+        "share": 0.5431944444444444,
         "repos": 18
       },
       {
@@ -1753,12 +1753,12 @@
       },
       {
         "name": "Twig",
-        "share": 0.28885,
+        "share": 0.28559999999999997,
         "repos": 2
       },
       {
         "name": "JavaScript",
-        "share": 0.2847416666666666,
+        "share": 0.28461666666666663,
         "repos": 24
       },
       {
@@ -1783,7 +1783,7 @@
       },
       {
         "name": "CSS",
-        "share": 0.03508,
+        "share": 0.034993333333333335,
         "repos": 15
       },
       {
@@ -1801,5 +1801,5 @@
     "repos": 35,
     "privateRepos": 23
   },
-  "builtAt": "2026-12-16T01:05:26.825Z"
+  "builtAt": "2026-12-16T15:56:03.177Z"
 }

@@ -164,9 +164,9 @@
       "version": "1.2.0",
       "releasedAt": "2026-12-05T20:15:57.334Z",
       "releases": 5,
-      "downloads": 336,
+      "downloads": 339,
       "period": "month",
-      "monthly": 336,
+      "monthly": 339,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/prepare-image",
       "registry": "npm",
@@ -191,14 +191,41 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 105,
+      "downloads": 104,
       "period": "month",
-      "monthly": 105,
+      "monthly": 104,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
       "id": "@kaveraa/keycloak-sanctum-vue",
       "name": "keycloak-sanctum-vue"
+    },
+    "followtheme": {
+      "description": "A scoped theme follows the overlays it opens: dialogs, popovers and toasts portalled to body keep the theme of the section that opened them. React, Vue, any portal library.",
+      "keywords": [
+        "theme",
+        "portal",
+        "teleport",
+        "css-variables",
+        "dark-mode",
+        "radix",
+        "vaul",
+        "react",
+        "vue"
+      ],
+      "repo": "git+https://github.com/kaveraa/followtheme.git",
+      "language": "JavaScript",
+      "version": "0.1.2",
+      "releasedAt": "2026-10-08T10:38:05.078Z",
+      "releases": 2,
+      "downloads": 49,
+      "period": "month",
+      "monthly": 49,
+      "stars": null,
+      "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
+      "registry": "npm",
+      "id": "@kaveraa/followtheme",
+      "name": "followtheme"
     },
     "site-audit": {
       "description": "Audit a website you own from the command line: SEO, security headers, TLS and known vulnerabilities, with a fix for every finding.",
@@ -227,40 +254,13 @@
       "registry": "npm",
       "id": "@kaveraa/site-audit",
       "name": "site-audit"
-    },
-    "followtheme": {
-      "description": "A scoped theme follows the overlays it opens: dialogs, popovers and toasts portalled to body keep the theme of the section that opened them. React, Vue, any portal library.",
-      "keywords": [
-        "theme",
-        "portal",
-        "teleport",
-        "css-variables",
-        "dark-mode",
-        "radix",
-        "vaul",
-        "react",
-        "vue"
-      ],
-      "repo": "git+https://github.com/kaveraa/followtheme.git",
-      "language": "JavaScript",
-      "version": "0.1.2",
-      "releasedAt": "2026-10-08T10:38:05.078Z",
-      "releases": 2,
-      "downloads": 49,
-      "period": "month",
-      "monthly": 49,
-      "stars": null,
-      "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
-      "registry": "npm",
-      "id": "@kaveraa/followtheme",
-      "name": "followtheme"
     }
   },
   "github": {
-    "commits": 9868,
-    "contributions": 10111,
-    "commitsTotal": 10946,
-    "contributionsTotal": 11190,
+    "commits": 9871,
+    "contributions": 10114,
+    "commitsTotal": 10949,
+    "contributionsTotal": 11193,
     "days": [
       [
         "2025-12-21",
@@ -1736,7 +1736,11 @@
       ],
       [
         "2026-12-24",
-        2
+        4
+      ],
+      [
+        "2026-12-25",
+        1
       ]
     ],
     "languages": [
@@ -1752,7 +1756,7 @@
       },
       {
         "name": "TypeScript",
-        "share": 0.3275,
+        "share": 0.3274952380952381,
         "repos": 21
       },
       {
@@ -1762,7 +1766,7 @@
       },
       {
         "name": "JavaScript",
-        "share": 0.273204,
+        "share": 0.27304,
         "repos": 25
       },
       {
@@ -1772,17 +1776,17 @@
       },
       {
         "name": "HTML",
-        "share": 0.2133,
+        "share": 0.2131125,
         "repos": 8
       },
       {
         "name": "Shell",
-        "share": 0.12769999999999998,
+        "share": 0.12768888888888885,
         "repos": 9
       },
       {
         "name": "Python",
-        "share": 0.09833333333333334,
+        "share": 0.10026666666666667,
         "repos": 3
       },
       {
@@ -1805,5 +1809,5 @@
     "repos": 36,
     "privateRepos": 24
   },
-  "builtAt": "2026-12-24T12:22:18.872Z"
+  "builtAt": "2026-12-25T12:08:00.936Z"
 }

@@ -164,9 +164,9 @@
       "version": "1.2.0",
       "releasedAt": "2026-12-05T20:15:57.334Z",
       "releases": 5,
-      "downloads": 339,
+      "downloads": 342,
       "period": "month",
-      "monthly": 339,
+      "monthly": 342,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/prepare-image",
       "registry": "npm",
@@ -191,9 +191,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 105,
+      "downloads": 103,
       "period": "month",
-      "monthly": 105,
+      "monthly": 103,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
@@ -218,9 +218,9 @@
       "version": "0.1.2",
       "releasedAt": "2026-10-08T10:38:05.078Z",
       "releases": 2,
-      "downloads": 48,
+      "downloads": 47,
       "period": "month",
-      "monthly": 48,
+      "monthly": 47,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/followtheme",
       "registry": "npm",
@@ -262,34 +262,6 @@
     "commitsTotal": 10950,
     "contributionsTotal": 11194,
     "days": [
-      [
-        "2025-12-21",
-        0
-      ],
-      [
-        "2025-12-22",
-        0
-      ],
-      [
-        "2025-12-23",
-        0
-      ],
-      [
-        "2025-12-24",
-        2
-      ],
-      [
-        "2025-12-25",
-        0
-      ],
-      [
-        "2025-12-26",
-        0
-      ],
-      [
-        "2025-12-27",
-        0
-      ],
       [
         "2025-12-28",
         0
@@ -1745,6 +1717,10 @@
       [
         "2026-12-26",
         0
+      ],
+      [
+        "2026-12-27",
+        0
       ]
     ],
     "languages": [
@@ -1813,5 +1789,5 @@
     "repos": 36,
     "privateRepos": 24
   },
-  "builtAt": "2026-12-26T11:37:55.642Z"
+  "builtAt": "2026-12-27T11:44:35.558Z"
 }

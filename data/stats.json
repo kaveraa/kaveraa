@@ -164,9 +164,9 @@
       "version": "1.2.0",
       "releasedAt": "2026-12-05T20:15:57.334Z",
       "releases": 5,
-      "downloads": 377,
+      "downloads": 378,
       "period": "month",
-      "monthly": 377,
+      "monthly": 378,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/prepare-image",
       "registry": "npm",
@@ -191,9 +191,9 @@
       "version": "1.1.0",
       "releasedAt": "2026-10-08T10:29:31.566Z",
       "releases": 5,
-      "downloads": 115,
+      "downloads": 116,
       "period": "month",
-      "monthly": 115,
+      "monthly": 116,
       "stars": null,
       "url": "https://www.npmjs.com/package/@kaveraa/keycloak-sanctum-vue",
       "registry": "npm",
@@ -1801,5 +1801,5 @@
     "repos": 36,
     "privateRepos": 24
   },
-  "builtAt": "2026-12-30T12:46:02.152Z"
+  "builtAt": "2026-12-31T10:03:14.431Z"
 }
